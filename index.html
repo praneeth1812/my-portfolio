@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Name | Software Engineer</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="#home" class="logo">PraneethRachakonda<span>.dev</span></a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+        <button id="themeToggle" class="icon-btn" aria-label="Toggle theme">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+      </nav>
+      <button id="menuToggle" class="icon-btn menu-btn" aria-label="Toggle menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero reveal">
+      <p class="badge">Available for opportunities</p>
+      <h1>Hi, I'm <span class="accent">Rachakonda Praneeth Kumar</span></h1>
+      <h2>Software Engineer</h2>
+      <p class="hero-desc">
+        I design and build clean, reliable web applications and backend systems. 
+        Focused on writing maintainable code and solving real-world problems.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="assets/resume.pdf" class="btn btn-secondary" target="_blank" rel="noopener">
+          <i class="fa-solid fa-file-arrow-down"></i> Resume
+        </a>
+      </div>
+      <div class="social-row">
+        <a href="https://github.com/praneeth1812" target="_blank" rel="noopener" aria-label="GitHub">
+          <i class="fa-brands fa-github"></i>
+        </a>
+        <a href="https://linkedin.com/in/rachakonda-praneeth-kumar-8b4655273" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <i class="fa-brands fa-linkedin"></i>
+        </a>
+        <a href="https://x.com/praneeth18_" target="_blank" rel="noopener" aria-label="X / Twitter">
+          <i class="fa-brands fa-x-twitter"></i>
+        </a>
+        <a href="https://instagram.com/praneeth_rachakonda" target="_blank" rel="noopener" aria-label="Instagram">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+        <a href="mailto:praneethkumar1812@gmail.com" aria-label="Email">
+          <i class="fa-solid fa-envelope"></i>
+        </a>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section reveal">
+      <h3 class="section-title">About Me</h3>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            I'm a software engineer based in India who enjoys turning complex requirements 
+            into fast, user-friendly products. I work comfortably across the stack and 
+            care deeply about performance, clean architecture, and readable code.
+          </p>
+          <p>
+            When I'm not coding, I spend time exploring new tools, sharpening my core CS 
+            fundamentals, and building side projects.
+          </p>
+        </div>
+        <div class="about-stats">
+          <div class="stat-card">
+            <span class="stat-num">X+</span>
+            <span class="stat-label">Years Experience</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-num">10+</span>
+            <span class="stat-label">Projects Built</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section reveal">
+      <h3 class="section-title">Skills & Stack</h3>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <i class="fa-solid fa-code skill-icon"></i>
+          <h4>Languages</h4>
+          <p>Java, JavaScript, HTML5, CSS3, SQL</p>
+        </div>
+        <div class="skill-card">
+          <i class="fa-solid fa-layer-group skill-icon"></i>
+          <h4>Frameworks & Web</h4>
+          <p>Spring Boot, React, Node.js, REST APIs</p>
+        </div>
+        <div class="skill-card">
+          <i class="fa-solid fa-screwdriver-wrench skill-icon"></i>
+          <h4>Tools & Cloud</h4>
+          <p>Git, GitHub, Vercel, Docker, Linux</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section reveal">
+      <h3 class="section-title">Featured Projects</h3>
+      <div class="projects-grid">
+        <!-- Project 1 -->
+        <article class="project-card">
+          <div class="project-top">
+            <i class="fa-regular fa-folder-open project-folder"></i>
+            <div class="project-links">
+              <a href="https://github.com/YOUR_USERNAME/project-1" target="_blank" rel="noopener" aria-label="Source Code">
+                <i class="fa-brands fa-github"></i>
+              </a>
+              <a href="https://project-1.vercel.app" target="_blank" rel="noopener" aria-label="Live Demo">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+            </div>
+          </div>
+          <h4>Project Title One</h4>
+          <p>Brief description of the problem this project solves, key features, and your role in building it.</p>
+          <ul class="tech-tags">
+            <li>Java</li>
+            <li>HTML/CSS</li>
+            <li>JavaScript</li>
+          </ul>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="project-card">
+          <div class="project-top">
+            <i class="fa-regular fa-folder-open project-folder"></i>
+            <div class="project-links">
+              <a href="https://github.com/YOUR_USERNAME/project-2" target="_blank" rel="noopener" aria-label="Source Code">
+                <i class="fa-brands fa-github"></i>
+              </a>
+              <a href="https://project-2.vercel.app" target="_blank" rel="noopener" aria-label="Live Demo">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+            </div>
+          </div>
+          <h4>Project Title Two</h4>
+          <p>Brief description of the problem this project solves, key features, and your role in building it.</p>
+          <ul class="tech-tags">
+            <li>React</li>
+            <li>REST API</li>
+            <li>Vercel</li>
+          </ul>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="project-card">
+          <div class="project-top">
+            <i class="fa-regular fa-folder-open project-folder"></i>
+            <div class="project-links">
+              <a href="https://github.com/YOUR_USERNAME/project-3" target="_blank" rel="noopener" aria-label="Source Code">
+                <i class="fa-brands fa-github"></i>
+              </a>
+              <a href="https://project-3.vercel.app" target="_blank" rel="noopener" aria-label="Live Demo">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+            </div>
+          </div>
+          <h4>Project Title Three</h4>
+          <p>Brief description of the problem this project solves, key features, and your role in building it.</p>
+          <ul class="tech-tags">
+            <li>Node.js</li>
+            <li>SQL</li>
+            <li>Docker</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section reveal">
+      <h3 class="section-title">Get In Touch</h3>
+      <p>
+        I'm open to software engineering roles, freelance collaborations, or just a quick tech chat. 
+        Drop me an email or connect on any platform below.
+      </p>
+      <a href="mailto:you@example.com" class="btn btn-primary">
+        <i class="fa-solid fa-paper-plane"></i> Say Hello
+      </a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> Your Name. Built with HTML, CSS &amp; JS.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
